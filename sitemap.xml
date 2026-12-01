@@ -1,15 +1,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml"><url>
     <loc>https://dio.adeom.dev/game-rules/paths/brawler</loc>
-    <lastmod>2026-09-07T17:14:32.540Z</lastmod>
+    <lastmod>2026-11-09T21:16:39.227Z</lastmod>
   </url><url>
     <loc>https://dio.adeom.dev/game-rules/paths/conquering-the-hearts</loc>
     <lastmod>2026-09-29T13:37:51.457Z</lastmod>
   </url><url>
     <loc>https://dio.adeom.dev/game-rules/paths/great-work</loc>
     <lastmod>2026-09-27T14:36:00.137Z</lastmod>
-  </url><url>
-    <loc>https://dio.adeom.dev/game-rules/paths/healing-the-body</loc>
-    <lastmod>2026-06-17T18:40:29.808Z</lastmod>
   </url><url>
     <loc>https://dio.adeom.dev/game-rules/paths/peerless-warrior</loc>
     <lastmod>2026-10-19T19:37:19.955Z</lastmod>
@@ -19,6 +16,9 @@
   </url><url>
     <loc>https://dio.adeom.dev/game-rules/paths/tugging-at-heartstrings</loc>
     <lastmod>2026-09-29T13:46:49.046Z</lastmod>
+  </url><url>
+    <loc>https://dio.adeom.dev/game-rules/paths/walking-the-ways</loc>
+    <lastmod>2026-12-01T17:04:40.727Z</lastmod>
   </url><url>
     <loc>https://dio.adeom.dev/game-rules/paths/working-with-what-is-on-hand</loc>
     <lastmod>2026-10-19T20:07:17.341Z</lastmod>
@@ -81,23 +81,23 @@
     <lastmod>2023-08-23T19:09:04.000Z</lastmod>
   </url><url>
     <loc>https://dio.adeom.dev/game-rules/paths/</loc>
-    <lastmod>2026-10-19T20:26:12.996Z</lastmod>
+    <lastmod>2026-12-01T19:16:24.034Z</lastmod>
   </url><url>
     <loc>https://dio.adeom.dev/game-rules/</loc>
-    <lastmod>2026-10-19T20:26:12.996Z</lastmod>
+    <lastmod>2026-12-01T19:16:24.034Z</lastmod>
   </url><url>
     <loc>https://dio.adeom.dev/game-rules/playing-the-game/</loc>
-    <lastmod>2026-10-19T20:26:12.996Z</lastmod>
+    <lastmod>2026-12-01T19:16:24.034Z</lastmod>
   </url><url>
     <loc>https://dio.adeom.dev/settings/stargazers/lineages/</loc>
-    <lastmod>2026-10-19T20:26:12.996Z</lastmod>
+    <lastmod>2026-12-01T19:16:24.034Z</lastmod>
   </url><url>
     <loc>https://dio.adeom.dev/settings/stargazers/</loc>
-    <lastmod>2026-10-19T20:26:12.996Z</lastmod>
+    <lastmod>2026-12-01T19:16:24.034Z</lastmod>
   </url><url>
     <loc>https://dio.adeom.dev/settings/</loc>
-    <lastmod>2026-10-19T20:26:12.996Z</lastmod>
+    <lastmod>2026-12-01T19:16:24.034Z</lastmod>
   </url><url>
     <loc>https://dio.adeom.dev/tags/</loc>
-    <lastmod>2026-10-19T20:26:12.996Z</lastmod>
+    <lastmod>2026-12-01T19:16:24.034Z</lastmod>
   </url></urlset>
